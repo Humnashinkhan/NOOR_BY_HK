@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #F5EBDD;
+  --color-gold: #B58A4A;
+  --color-bronze: #79552F;
+  --color-espresso: #30251F;
+
+  --font-heading: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'DM Sans', Arial, sans-serif;
+}
+
+body {
+  @apply bg-ivory text-espresso font-body;
+}
+
+h1, h2, h3 {
+  @apply font-heading font-semibold;
+}
